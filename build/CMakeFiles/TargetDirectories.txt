@@ -1,0 +1,3 @@
+C:/Users/VOZAK/Documents/TinyNet/build/CMakeFiles/mnist.dir
+C:/Users/VOZAK/Documents/TinyNet/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/VOZAK/Documents/TinyNet/build/CMakeFiles/ZERO_CHECK.dir
